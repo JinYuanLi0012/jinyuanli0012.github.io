@@ -131,7 +131,7 @@ h3 { font-size: 16px; font-weight: 700; color: var(--ink); margin: 0 0 4px; }
 .pub .title { font-size: 20px; line-height: 1.45; font-weight: 700; color: var(--ink); }
 .pub .title:hover { color: var(--link-hover); }
 .pub .authors { margin: 8px 0 0; font-size: 18px; }
-.pub .authors b { color: var(--ink); font-size: 1.07em; }
+.pub .authors b { color: var(--ink); font-size: 1.12em; }
 .pub .venue { margin: 4px 0 0; font-size: 18px; font-style: italic; color: var(--muted); }
 .pub .venue .hl { font-style: normal; }
 .pub .hl { color: var(--hl); font-weight: 700; }
