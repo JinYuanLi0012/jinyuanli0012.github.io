@@ -131,11 +131,17 @@ h3 { font-size: 16px; font-weight: 700; color: var(--ink); margin: 0 0 4px; }
 .pub .title { font-size: 20px; line-height: 1.45; font-weight: 700; color: var(--ink); }
 .pub .title:hover { color: var(--link-hover); }
 .pub .authors { margin: 8px 0 0; font-size: 18px; }
-.pub .authors b { color: var(--ink); }
+.pub .authors b { color: var(--ink); font-size: 1.07em; }
 .pub .venue { margin: 4px 0 0; font-size: 18px; font-style: italic; color: var(--muted); }
 .pub .venue .hl { font-style: normal; }
 .pub .hl { color: var(--hl); font-weight: 700; }
-.pub .acts { margin-top: 8px; color: var(--muted); font-size: 18px; }
+.pub .acts { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; }
+.pub .acts .btn {
+  display: inline-flex; align-items: center; gap: 6px; padding: 3px 12px; border: 1px solid var(--line); border-radius: 6px;
+  font-size: 15px; font-weight: 500; line-height: 1.6; color: var(--ink); transition: border-color .15s, color .15s;
+}
+.pub .acts .btn:hover { border-color: var(--link); color: var(--link); }
+.pub .acts .btn svg { width: 15px; height: 15px; flex: none; }
 @media (max-width: 640px) {
   .pub { grid-template-columns: 1fr; gap: 14px; padding: 18px 0; margin: 0; }
   .pub .thumb { min-height: 0; }
