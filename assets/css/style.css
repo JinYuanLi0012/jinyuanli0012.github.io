@@ -55,7 +55,6 @@ strong, b { font-weight: 700; }
 }
 .intro .links a:hover { border-color: var(--link); color: var(--link); }
 .intro .links svg { width: 23px; height: 23px; }
-.intro .links a.cv { font-size: 18px; font-weight: 700; letter-spacing: .02em; text-decoration: none; }
 @media (max-width: 820px) {
   .hero { grid-template-columns: 1fr; gap: 20px; padding-top: 28px; align-items: start; }
   .hero .photo img { width: 180px; height: auto; aspect-ratio: 803 / 900; }
