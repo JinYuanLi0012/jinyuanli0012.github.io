@@ -1,19 +1,6 @@
 (function () {
   var root = document.documentElement;
 
-  /* ---------- Dark mode toggle ---------- */
-  var themeBtn = document.querySelector('.theme-btn');
-  function isDark() {
-    var t = root.dataset.theme;
-    if (t) return t === 'dark';
-    return window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches;
-  }
-  themeBtn.addEventListener('click', function () {
-    var next = isDark() ? 'light' : 'dark';
-    root.dataset.theme = next;
-    try { localStorage.setItem('theme', next); } catch (e) {}
-  });
-
   /* ---------- Nav: border on scroll + active section ---------- */
   var nav = document.querySelector('.nav');
   var links = Array.prototype.slice.call(nav.querySelectorAll('li a'));
