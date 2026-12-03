@@ -153,6 +153,11 @@ h3 { font-size: 16px; font-weight: 700; color: var(--ink); margin: 0 0 4px; }
   .plain li { grid-template-columns: 1fr; gap: 0; padding: 4px 0; }
 }
 
+.ri { margin: 0 0 12px; }
+.ri-list { margin: 0 0 12px; padding-left: 1.2em; }
+.ri-list li { margin-bottom: 8px; }
+.nw { white-space: nowrap; }
+.ri-list li::marker { color: var(--muted); }
 .misc { margin: 0 0 14px; }
 .misc:last-child { margin-bottom: 0; }
 
