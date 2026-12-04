@@ -27,7 +27,7 @@
 
 
   /* ---------- Keep each author's name on one line ("Jinyuan Li" never splits) ---------- */
-  document.querySelectorAll('.pub .authors').forEach(function (el) {
+  document.querySelectorAll('.paper .authors').forEach(function (el) {
     var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null), n;
     while ((n = w.nextNode())) n.nodeValue = n.nodeValue.replace(/([^,\s]) (?=[^\s])/g, '$1\u00A0');
   });

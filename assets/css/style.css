@@ -89,9 +89,9 @@ h3 { font-size: 16px; font-weight: 700; color: var(--ink); margin: 0 0 4px; }
 
 /* ---------- Publications ---------- */
 
-.pub { display: grid; grid-template-columns: 350px minmax(0, 1fr); gap: 38px; align-items: stretch; padding: 22px 14px; margin: 0 -14px; border-radius: 12px; }
-.pub:hover { background: var(--hover-bg); }
-.pub-img { display: flex; }
+.paper { display: grid; grid-template-columns: 350px minmax(0, 1fr); gap: 38px; align-items: stretch; padding: 22px 14px; margin: 0 -14px; border-radius: 12px; }
+.paper:hover { background: var(--hover-bg); }
+.paper-fig { display: flex; }
 .venue-badge {
   position: absolute; top: 10px; left: 10px; z-index: 1; box-shadow: 0 1px 3px rgba(0,0,0,.18);
   background: #0048a6; color: #fff; padding: 2px 10px; border-radius: 4px;
@@ -103,32 +103,32 @@ h3 { font-size: 16px; font-weight: 700; color: var(--ink); margin: 0 0 4px; }
 .venue-badge.acl     { background: #c0392b; }
 .venue-badge.tmm     { background: #d9771a; }
 .venue-badge.arxiv   { background: #7a7f87; }
-.pub .thumb { position: relative; width: 100%; min-height: 150px;  background: var(--img-bg); border: 1px solid var(--line); border-radius: 10px; padding: 6px; }
+.paper .thumb { position: relative; width: 100%; min-height: 150px;  background: var(--img-bg); border: 1px solid var(--line); border-radius: 10px; padding: 6px; }
 /* the frame always matches the text height; the figure is scaled to fit inside it */
-.pub .thumb img {
+.paper .thumb img {
   position: absolute; inset: 6px; margin: auto; width: auto; height: auto;
   max-width: calc(100% - 12px); max-height: calc(100% - 12px);
   background: #fff; border-radius: 4px;   /* white sits only behind the figure itself */
 }
-.pub .title { font-size: 20px; line-height: 1.45; font-weight: 700; color: var(--ink); }
-.pub .title:hover { color: var(--link-hover); }
-.pub .authors { margin: 8px 0 0; font-size: 18px; }
-.pub .authors b { color: var(--ink); font-size: 1.12em; }
-.pub .venue { margin: 4px 0 0; font-size: 18px; font-style: italic; color: var(--muted); }
-.pub .venue .hl { font-style: normal; }
-.pub .hl { color: var(--hl); font-weight: 700; }
-.pub .acts { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; }
-.pub .acts .btn {
+.paper .title { font-size: 20px; line-height: 1.45; font-weight: 700; color: var(--ink); }
+.paper .title:hover { color: var(--link-hover); }
+.paper .authors { margin: 8px 0 0; font-size: 18px; }
+.paper .authors b { color: var(--ink); font-size: 1.12em; }
+.paper .venue { margin: 4px 0 0; font-size: 18px; font-style: italic; color: var(--muted); }
+.paper .venue .hl { font-style: normal; }
+.paper .hl { color: var(--hl); font-weight: 700; }
+.paper .acts { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; }
+.paper .acts .btn {
   display: inline-flex; align-items: center; gap: 6px; padding: 3px 12px; border: 1px solid var(--line); border-radius: 6px;
   font-size: 15px; font-weight: 500; line-height: 1.6; color: var(--ink); transition: border-color .15s, color .15s;
 }
-.pub .acts .btn:hover { border-color: var(--link); color: var(--link); }
-.pub .acts .btn svg { width: 15px; height: 15px; flex: none; }
+.paper .acts .btn:hover { border-color: var(--link); color: var(--link); }
+.paper .acts .btn svg { width: 15px; height: 15px; flex: none; }
 @media (max-width: 640px) {
-  .pub { grid-template-columns: 1fr; gap: 14px; padding: 18px 0; margin: 0; }
-  .pub .thumb { min-height: 0; }
-  .pub .thumb img { position: static; width: 100%; height: auto; }
-  .pub:hover { background: none; }
+  .paper { grid-template-columns: 1fr; gap: 14px; padding: 18px 0; margin: 0; }
+  .paper .thumb { min-height: 0; }
+  .paper .thumb img { position: static; width: 100%; height: auto; }
+  .paper:hover { background: none; }
   }
 
 /* ---------- Experience / education ---------- */
