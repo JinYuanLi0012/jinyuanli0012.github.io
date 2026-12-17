@@ -158,6 +158,13 @@ h3 { font-size: 16px; font-weight: 700; color: var(--ink); margin: 0 0 4px; }
 .ri-list { margin: 0 0 12px; padding-left: 1.2em; }
 .ri-list li { margin-bottom: 8px; }
 .nw { white-space: nowrap; }
+/* venue names in Research Interests share the paper-badge colors */
+.ri-list .v { font-weight: 600; }
+.ri-list .v.neurips { color: #6f42c1; }
+.ri-list .v.iclr    { color: #0e7c7b; }
+.ri-list .v.icml    { color: #0048a6; }
+.ri-list .v.emnlp   { color: #1e7a3c; }
+.ri-list .v.acl     { color: #c0392b; }
 .ri-list li::marker { color: var(--muted); }
 .misc { margin: 0 0 14px; }
 .misc:last-child { margin-bottom: 0; }
