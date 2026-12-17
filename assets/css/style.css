@@ -103,6 +103,7 @@ h3 { font-size: 16px; font-weight: 700; color: var(--ink); margin: 0 0 4px; }
 .venue-badge.acl     { background: #c0392b; }
 .venue-badge.tmm     { background: #d9771a; }
 .venue-badge.arxiv   { background: #7a7f87; }
+.venue-badge.iclr    { background: #0e7c7b; }
 .paper .thumb { position: relative; width: 100%; min-height: 150px;  background: var(--img-bg); border: 1px solid var(--line); border-radius: 10px; padding: 6px; }
 /* the frame always matches the text height; the figure is scaled to fit inside it */
 .paper .thumb img {
