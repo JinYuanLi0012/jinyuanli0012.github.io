@@ -77,15 +77,6 @@ h2 {
 h2 .sub { font-size: 15.5px; font-weight: 400; }
 h3 { font-size: 16px; font-weight: 700; color: var(--ink); margin: 0 0 4px; }
 
-/* ---------- News ---------- */
-.news { list-style: none; margin: 0; padding: 0; }
-.news li { display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: 14px; padding: 6px 0; }
-.news time { color: var(--muted); font-size: 17.5px; font-weight: 700; padding-top: 1px; }
-.news .hl { color: var(--hl); font-weight: 700; }
-.js .news li.extra { display: none; }
-.js .news.open li.extra { display: grid; }
-.more-btn { margin-top: 6px; font: inherit; font-size: 14px; color: var(--link); background: none; border: 0; padding: 0; cursor: pointer; }
-.more-btn:hover { color: var(--link-hover); }
 
 /* ---------- Publications ---------- */
 
@@ -174,8 +165,7 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
 @media print {
-  .nav, .more-btn { display: none !important; }
-  .js .news li.extra { display: grid !important; }
+  .nav { display: none !important; }
 }
 
 /* Line breaking: no automatic balancing; short last lines are fixed by wording or desktop-only breaks (br.d). */

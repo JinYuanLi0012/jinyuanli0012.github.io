@@ -16,16 +16,6 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  /* ---------- News: show older ---------- */
-  var news = document.querySelector('.news');
-  var moreBtn = document.querySelector('[data-more]');
-  if (!news.querySelector('.extra')) moreBtn.hidden = true;
-  moreBtn.addEventListener('click', function () {
-    var open = news.classList.toggle('open');
-    moreBtn.textContent = open ? 'Show less' : 'Show older news';
-  });
-
-
   /* ---------- Keep each author's name on one line ("Jinyuan Li" never splits) ---------- */
   document.querySelectorAll('.paper .authors').forEach(function (el) {
     var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null), n;
